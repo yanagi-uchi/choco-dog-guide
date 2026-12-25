@@ -1,0 +1,88 @@
+{
+ "articles": {
+  "pet-m362-01": {
+   "cited": [
+    "camp",
+    "finer",
+    "pico",
+    "camp",
+    "finer",
+    "finer",
+    "jre",
+    "jrw",
+    "camp",
+    "finer",
+    "jre",
+    "jrw",
+    "camp",
+    "finer",
+    "camp",
+    "finer",
+    "camp",
+    "finer"
+   ],
+   "links": [
+    "https://www.richell.co.jp/products/pet/item/?sid=058573",
+    "https://www.richell.co.jp/products/pet/item/?sid=059930",
+    "https://www.richell.co.jp/products/pet/item/?sid=059930",
+    "https://www.richell.co.jp/products/pet/item/?sid=156260",
+    "https://www.richell.co.jp/products/pet/item/?sid=156260"
+   ],
+   "offers": [],
+   "path": "a/small-dog-carrier-train-size-weight/index.html",
+   "sources": [
+    "jre",
+    "jrw",
+    "pico",
+    "camp",
+    "finer"
+   ],
+   "url_path": "a/small-dog-carrier-train-size-weight/"
+  },
+  "pet-m363-02": {
+   "cited": [
+    "taiyaki",
+    "ebiten",
+    "taiyaki",
+    "ebiten",
+    "petio-puppy"
+   ],
+   "links": [
+    "https://www.petio.com/c/dog/dog-toy/dog-doll/4903588278778",
+    "https://www.petio.com/c/dog/dog-toy/dog-rope/4903588279591",
+    "https://www.youtube.com/@choco-yorkie-diary"
+   ],
+   "offers": [],
+   "path": "a/small-dog-toy-30g-73g/index.html",
+   "sources": [
+    "taiyaki",
+    "ebiten",
+    "petio-puppy"
+   ],
+   "url_path": "a/small-dog-toy-30g-73g/"
+  }
+ },
+ "base_url": "https://yanagi-uchi.github.io/choco-dog-guide",
+ "build_id": "b1abf897b3c3a22f",
+ "env": "PUBLIC",
+ "files": {
+  ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "404.html": "ca0ee8f3a775359166384ada49ffa20b86268e7707b054f8558112a38c56dfe3",
+  "a/small-dog-carrier-train-size-weight/index.html": "de5141f05cf13641a4c80968f73cf377e550ab73f835379a1bebac2e97328ddd",
+  "a/small-dog-toy-30g-73g/index.html": "275ce2039fb518a4427115bd2a673bd427d64bdc66f103845193c19539530200",
+  "about/index.html": "fb413787bf29ca823b123b5d1efdd13f51ff530c6d16a4d546776d47e4cba24d",
+  "ad-policy/index.html": "7b1d923e604d38ce9f212731a27afcc209edf72bc238e490680236687b03ad09",
+  "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
+  "assets/style.css": "a5db999e15d5ff6d178c7112ba832db4fa7a627bb895b74725f6672a2ce9cc54",
+  "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
+  "changelog/index.html": "3e568e10c843a024d90c24f0430fd108b2f8cbe38cc064a9297e354a616b4294",
+  "index.html": "122bef9eb3adc821835a3467435bdaca854313e01d2578852b7984d19f2eea2c",
+  "privacy/index.html": "1a5a118b7220770a22f8541c00a5c82129f965371027856e9d7abc758a65e8a0",
+  "robots.txt": "a7de197b6be7efb8c7a251fbf3b1eeea2121b66ce78a397e6c9744c87f4c10e8",
+  "sitemap.xml": "bdd054a0f145b96554616a7589961a14f1cf30166742bf84d5d222e450709f20"
+ },
+ "prices": null,
+ "schema": "affiliate-desk-build/1",
+ "site_id": "pet",
+ "tools": []
+}
