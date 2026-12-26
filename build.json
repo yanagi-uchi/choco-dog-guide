@@ -63,13 +63,13 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/choco-dog-guide",
- "build_id": "b1abf897b3c3a22f",
+ "build_id": "1bfb5114113e5cfb",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "ca0ee8f3a775359166384ada49ffa20b86268e7707b054f8558112a38c56dfe3",
   "a/small-dog-carrier-train-size-weight/index.html": "de5141f05cf13641a4c80968f73cf377e550ab73f835379a1bebac2e97328ddd",
-  "a/small-dog-toy-30g-73g/index.html": "275ce2039fb518a4427115bd2a673bd427d64bdc66f103845193c19539530200",
+  "a/small-dog-toy-30g-73g/index.html": "d1c0d7fe0664ad0393e8c3fb7c16dedab02a30922b0b1e42d1a210e843cbce34",
   "about/index.html": "fb413787bf29ca823b123b5d1efdd13f51ff530c6d16a4d546776d47e4cba24d",
   "ad-policy/index.html": "7b1d923e604d38ce9f212731a27afcc209edf72bc238e490680236687b03ad09",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
