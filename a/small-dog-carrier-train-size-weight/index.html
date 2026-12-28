@@ -68,7 +68,7 @@ var API={ITEMS:ITEMS,grams:grams,evaluateCarrier:evaluateCarrier,resultText:resu
 if(typeof window!=="undefined")window.PetCarrier=API;
 if(typeof document==="undefined"||!document.getElementById("carrier-calc"))return;
 var dog=document.getElementById("cc-dog"),extra=document.getElementById("cc-extra"),out=document.getElementById("out");
-var INTRO=out.innerHTML;
+var INTRO=out.innerHTML,own=false;// M36.7: only the reader's own trusted input counts as their calculation (not the example or reset)
 function clear(){while(out.firstChild)out.removeChild(out.firstChild)}
 function render(){clear();out.setAttribute("data-valid","0");
 if(dog.value.trim()===""){out.innerHTML=INTRO;return}
@@ -81,11 +81,12 @@ b.textContent=it.name+"（体重の目安 "+(it.maker_guide_g/1000)+"kg以下）
 li.appendChild(b);li.appendChild(s);ul.appendChild(li)});
 out.appendChild(ul);var note=document.createElement("p");note.className="hint";
 note.textContent="数値条件の範囲内でも、乗車できるかや犬の体格に合うかは確定できません。乗る前に利用する鉄道会社の案内を確認してください。";
-out.appendChild(note);out.setAttribute("data-valid","1")}
-dog.addEventListener("input",render);extra.addEventListener("input",render);
+out.appendChild(note);out.setAttribute("data-valid",own?"1":"0")}
+function edit(e){if(e&&e.isTrusted)own=true;render()}
+dog.addEventListener("input",edit);extra.addEventListener("input",edit);
 document.getElementById("cc-run").addEventListener("click",render);
-document.getElementById("cc-example").addEventListener("click",function(){dog.value="3";extra.value="200";render()});
-document.getElementById("cc-reset").addEventListener("click",function(){dog.value="";extra.value="0";render();dog.focus()});
+document.getElementById("cc-example").addEventListener("click",function(){own=false;dog.value="3";extra.value="200";render()});
+document.getElementById("cc-reset").addEventListener("click",function(){own=false;dog.value="";extra.value="0";render();dog.focus()});
 })();
 </script>
 
